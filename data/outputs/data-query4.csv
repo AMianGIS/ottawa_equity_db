@@ -1,0 +1,51 @@
+"neighbourhood_name","nei_score","equity_classification","population_2021","ward","health_centre","park_count","park_sqm_per_person"
+"Sandy Hill-Strathcona Heights",37.4,"Red",1891,"Rideau-Vanier","Sandy Hill CHC",3,30.87
+"Heron Gate",39.1,"Red",4660,"Alta Vista","South-East Ottawa CHC",2,6.99
+"Vanier-McArthur Ave",46.1,"Red",3218,"Rideau-Vanier","Vanier CSC",1,2.97
+"Heatherington-Fairlea",47.7,"Red",5314,"Gloucester-Southgate","South-East Ottawa CHC",2,10.70
+"Ledbury-Albion",47.7,"Red",3111,"River","South-East Ottawa CHC",3,49.15
+"Overbrook-The Four Corners-Queen Mary Court",47.7,"Red",4410,"Rideau-Rockcliffe","Rideau-Rockcliffe CRC",4,9.76
+"Hawthorn Meadows-Confederation Court",48.2,"Red",3975,"Alta Vista","South-East Ottawa CHC",2,3.32
+"Britannia Woods-Michele Heights",48.3,"Red",5094,"Bay","Pinecrest-Queensway CHC",4,13.38
+"Carlington-Belleview-Lepage-Caldwell",48.4,"Red",6015,"River","Carlington CHC",3,24.73
+"Cummings-Cyrville",49.9,"Red",4146,"Beacon Hill-Cyrville","Eastern Ottawa Resource Centre",3,17.11
+"Bayshore",51.5,"Red",7705,"Bay","Pinecrest-Queensway CHC",3,4.70
+"Hunt Club West-Ashgrove-Shearwater Court",52.0,"Red",5194,"River","Hunt Club-Riverside CSC",3,22.72
+"Wateridge Village at Rockcliffe",52.5,"Red",2737,"Rideau-Rockcliffe","Rideau-Rockcliffe CRC",9,42.08
+"Vanier-Montreal Rd",52.7,"Red",3325,"Rideau-Vanier","Vanier CSC",5,1.76
+"Dalhousie-Rochester Heights",53.0,"Red",3579,"Somerset","Somerset West CHC",2,4.97
+"Emerald Woods-Sawmill Creek",53.5,"Red",5714,"Gloucester-Southgate","Eastern Ottawa Resource Centre",6,14.86
+"Lowertown-Rideau St",53.7,"Red",4418,"Rideau-Vanier","Lowertown CRC",2,2.37
+"Brittany-Beechwood",54.7,"Red",4641,"Rideau-Vanier","Rideau-Rockcliffe CRC",2,2.72
+"Vanier-Parkway-Kingsview Park",55.5,"Red",3142,"Rideau-Vanier","Vanier CSC",2,0.23
+"Lowertown-Beausoleil Dr",55.6,"Red",4023,"Rideau-Vanier","Lowertown CRC",3,3.37
+"Overbrook-Donald Court",56.3,"Red",5848,"Rideau-Rockcliffe","Rideau-Rockcliffe CRC",4,14.70
+"Britannia Village-Eva Tylor Court-Winthrop Court-Regina Towers",56.5,"Red",6447,"Bay","Pinecrest-Queensway CHC",2,4.89
+"Forbes",56.6,"Red",5549,"Rideau-Rockcliffe","Rideau-Rockcliffe CRC",4,9.15
+"Vanier-Richelieu Park",56.7,"Red",4717,"Rideau-Vanier","Vanier CSC",4,3.76
+"Rideauview-Courtland Park-Experimental Farm-Carleton University",57.1,"Red",5720,"River","Carlington CHC",3,6.69
+"East Industrial-Sheffield Glen-Russell Heights",58.7,"Red",7865,"Alta Vista","Eastern Ottawa Resource Centre",4,7.74
+"University of Ottawa",58.7,"Red",770,"Rideau-Vanier","Sandy Hill CHC",0,NULL
+"Byward Market",59.2,"Red",3059,"Rideau-Vanier","Lowertown CRC",3,1.73
+"Clementine",59.5,"Red",4147,"Capital","Centretown CHC",4,22.60
+"Sandy Hill-King Edward Ave",60.0,"Red",5131,"Rideau-Vanier","Sandy Hill CHC",3,4.48
+"Rideau River Park-Riviera",60.2,"Red",4426,"Capital","South-East Ottawa CHC",0,NULL
+"Somerset-Chinatown",60.4,"Red",4187,"Somerset","Somerset West CHC",3,1.94
+"Beacon Hill South",60.6,"Red",3189,"Beacon Hill-Cyrville","Eastern Ottawa Resource Centre",4,43.54
+"Skyline-Fisher Heights",61.2,"Red",6451,"Knoxdale-Merivale","Nepean, Redeau and Osgoode CRC",5,8.67
+"Viscount Alexander Park-La Cite",61.2,"Red",6158,"Rideau-Rockcliffe","Eastern Ottawa Resource Centre",5,9.21
+"Morrison Gardens",62.1,"Red",3896,"College","Pinecrest-Queensway CHC",2,7.25
+"Greenboro-Hunt Club Park",62.2,"Red",4075,"Gloucester-Southgate","South-East Ottawa CHC",4,26.32
+"Hunt Club Park-East Industrial",62.2,"Red",4481,"Gloucester-Southgate","Eastern Ottawa Resource Centre",7,41.41
+"Bells Corners West-Bellwood-Westcliffe Estates",62.5,"Red",4821,"College","Nepean, Redeau and Osgoode CRC",6,13.70
+"Greenbelt-Fallowfield",62.6,"Red",2194,"Rideau-Jock","Nepean, Redeau and Osgoode CRC",8,366.15
+"Vanier-Landry St",62.6,"Red",3355,"Rideau-Vanier","Vanier CSC",2,0.86
+"Woodpark",62.9,"Red",3622,"Bay","Pinecrest-Queensway CHC",2,8.75
+"Foster Farm",63.5,"Red",6826,"Bay","Pinecrest-Queensway CHC",6,23.46
+"Constance Bay-Dunrobin",63.7,"Red",7000,"West Carleton-March","Nepean, Redeau and Osgoode CRC",12,34.04
+"Manordale",63.8,"Red",1827,"Knoxdale-Merivale","Nepean, Redeau and Osgoode CRC",6,199.60
+"Carlington-Alexander",63.9,"Red",6369,"River","Carlington CHC",3,5.21
+"Parkwood Hills",63.9,"Red",4858,"Knoxdale-Merivale","Nepean, Redeau and Osgoode CRC",3,18.98
+"Marlborough",64.1,"Red",2368,"Rideau-Jock","Nepean, Redeau and Osgoode CRC",5,48.08
+"Greenboro East",64.3,"Red",6083,"Gloucester-Southgate","South-East Ottawa CHC",4,23.55
+"Uplands-Ottawa Airport",64.4,"Red",4007,"Gloucester-Southgate","Eastern Ottawa Resource Centre",4,10.08

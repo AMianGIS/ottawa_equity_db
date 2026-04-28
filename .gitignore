@@ -1,0 +1,19 @@
+# PyCharm files
+.idea/
+*.iml
+
+# Environment variables
+.env
+
+# Data
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db

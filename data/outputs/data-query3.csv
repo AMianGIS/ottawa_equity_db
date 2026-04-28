@@ -1,0 +1,219 @@
+"neighbourhood_name","nei_score","equity_classification","population_2021","total_park_area_sqm","park_sqm_per_person"
+"Centretown-Bank St",65.8,"Yellow",6233,342.86,0.06
+"Centretown-Golden Triangle",71.5,"Light Green",3238,285.70,0.09
+"Vanier-Parkway-Kingsview Park",55.5,"Red",3142,720.11,0.23
+"Sandy Hill-Riverfront-Cummings Bridge",65.5,"Yellow",5079,2943.66,0.58
+"Vanier-Landry St",62.6,"Red",3355,2886.53,0.86
+"The Glebe Annex-Little Italy",66.9,"Yellow",4835,6697.99,1.39
+"Byward Market",59.2,"Red",3059,5297.81,1.73
+"Vanier-Montreal Rd",52.7,"Red",3325,5839.37,1.76
+"Somerset-Chinatown",60.4,"Red",4187,8134.13,1.94
+"Hintonburg",72.9,"Light Green",4802,9690.51,2.02
+"Centretown-Lyon St-Maclaren St",68.8,"Yellow",4502,9478.76,2.11
+"Lowertown-Rideau St",53.7,"Red",4418,10470.03,2.37
+"Lincoln Heights-McEwen Towers",67.6,"Yellow",5554,14174.48,2.55
+"New Edinburg-Rideau Hall",73.7,"Green",3512,9077.86,2.58
+"Brittany-Beechwood",54.7,"Red",4641,12632.74,2.72
+"Old Barrhaven West-Fallowfield Rd",71.3,"Light Green",2196,6185.47,2.82
+"Vanier-McArthur Ave",46.1,"Red",3218,9569.91,2.97
+"Centretown-Downtown",73.5,"Green",5501,17923.13,3.26
+"Hawthorn Meadows-Confederation Court",48.2,"Red",3975,13204.80,3.32
+"Lowertown-Beausoleil Dr",55.6,"Red",4023,13570.54,3.37
+"Vanier-Richelieu Park",56.7,"Red",4717,17741.52,3.76
+"Rockcliffe-Manor Park",64.9,"Yellow",3429,13107.86,3.82
+"Borden Farm-Fisher Glen-Red Pine",65.6,"Yellow",6242,27061.87,4.34
+"Sandy Hill-King Edward Ave",60.0,"Red",5131,22964.03,4.48
+"City View-Algonquin College",67.1,"Yellow",5784,27126.08,4.69
+"Centretown-Elgin-Gladstone",66.9,"Yellow",4059,19027.89,4.69
+"Bayshore",51.5,"Red",7705,36209.53,4.70
+"Britannia Village-Eva Tylor Court-Winthrop Court-Regina Towers",56.5,"Red",6447,31507.32,4.89
+"Dalhousie-Rochester Heights",53.0,"Red",3579,17805.03,4.97
+"Westboro-Dovercourt",76.6,"Green",5213,26631.83,5.11
+"Bel Air Heights",67.4,"Yellow",6244,31954.03,5.12
+"Carlington-Alexander",63.9,"Red",6369,33172.81,5.21
+"Sussex Dr-Bingham Park",64.5,"Yellow",2029,11107.53,5.47
+"Old Barrhaven East-Rodeo Dr",68.8,"Yellow",5882,33422.03,5.68
+"Fallingbrook-Pineridge",72.4,"Light Green",4790,28880.81,6.03
+"Old Ottawa East-St Paul University",68.5,"Yellow",6273,38148.57,6.08
+"Laurentian View-Highland Park",77.9,"Green",6024,37874.70,6.29
+"Playfair Park",68.4,"Yellow",2463,16451.74,6.68
+"Barrhaven-Chapman Mills South",65.2,"Yellow",5334,35687.28,6.69
+"Rideauview-Courtland Park-Experimental Farm-Carleton University",57.1,"Red",5720,38238.39,6.69
+"Heron Gate",39.1,"Red",4660,32575.70,6.99
+"Morrison Gardens",62.1,"Red",3896,28261.25,7.25
+"East Industrial-Sheffield Glen-Russell Heights",58.7,"Red",7865,60861.68,7.74
+"Centretown-Lyon St-McLeod St",67.5,"Yellow",2774,21495.20,7.75
+"Glebe South-Dows Lake",77.5,"Green",4029,32354.46,8.03
+"Fallingbrook-Princess Louise Dr",69.7,"Light Green",4294,34593.47,8.06
+"Elmvale",74.8,"Green",3313,26785.06,8.08
+"Island Park-Van Lang",78.7,"Green",5351,43399.63,8.11
+"Whitehaven-Glabar Park",74.2,"Green",5749,47127.41,8.20
+"Skyline-Fisher Heights",61.2,"Red",6451,55942.40,8.67
+"Woodpark",62.9,"Red",3622,31699.38,8.75
+"Old Barrhaven East-Stinson Park",73.8,"Green",5423,48105.00,8.87
+"Old Barrhaven East-Mountshannon",69.8,"Light Green",5957,53931.07,9.05
+"Forbes",56.6,"Red",5549,50783.25,9.15
+"Viscount Alexander Park-La Cite",61.2,"Red",6158,56721.16,9.21
+"Canterbury",68.1,"Yellow",4836,46578.07,9.63
+"Bel Air Park-Copeland Park",72.7,"Light Green",3197,30820.76,9.64
+"Overbrook-The Four Corners-Queen Mary Court",47.7,"Red",4410,43044.85,9.76
+"Glen Cairn -Cope Dr",70.6,"Light Green",6029,59160.35,9.81
+"Old Barrhaven West-Houlahan Park-Moloughney Park",72.6,"Light Green",4448,44172.48,9.93
+"Emerald Meadows-Hope Side Rd",72.7,"Light Green",9531,95788.37,10.05
+"Uplands-Ottawa Airport",64.4,"Red",4007,40392.31,10.08
+"Mechanicsville",64.5,"Yellow",5415,55488.40,10.25
+"Heatherington-Fairlea",47.7,"Red",5314,56845.70,10.70
+"Parkdale-Civic Hospital",85.8,"Green",3564,39391.44,11.05
+"Chapel Hill North-Roy Park",66.3,"Yellow",3591,40273.02,11.21
+"Bridlewood",70.1,"Light Green",4740,53934.75,11.38
+"Hunt Club West-Owl Park",68.2,"Yellow",3445,40763.92,11.83
+"Island Park-Tunney's Pasture",78.7,"Green",3710,46138.53,12.44
+"South Keys",65.8,"Yellow",2865,36044.79,12.58
+"Meadowlands",69.6,"Light Green",3810,49856.58,13.09
+"Blackburn-Innes Park",64.8,"Yellow",3370,44408.47,13.18
+"Britannia Woods-Michele Heights",48.3,"Red",5094,68154.63,13.38
+"Emerald Meadows-Bridgestone Dr",76.1,"Green",6602,89311.93,13.53
+"Central Park",75.0,"Green",3970,53853.02,13.56
+"Bells Corners West-Bellwood-Westcliffe Estates",62.5,"Red",4821,66042.75,13.70
+"Old Barrhaven West-Weybridge",74.1,"Green",4955,69084.38,13.94
+"Cardinal Heights",66.7,"Yellow",4557,64297.73,14.11
+"Guildwood Estates",70.4,"Light Green",3723,53452.92,14.36
+"Lindenlea",71.3,"Light Green",2122,30975.99,14.60
+"Briargreen Park",78.0,"Green",2056,30120.13,14.65
+"Queenswood Heights South",72.7,"Light Green",3371,49459.91,14.67
+"Overbrook-Donald Court",56.3,"Red",5848,85968.79,14.70
+"Emerald Woods-Sawmill Creek",53.5,"Red",5714,84927.85,14.86
+"Corkery",70.7,"Light Green",3098,46755.19,15.09
+"Island Park-Fisher Park",85.9,"Green",2525,38232.81,15.14
+"Fallingbrook-Gardenway East",72.9,"Light Green",5183,79664.91,15.37
+"Glebe-Patterson Creek",84.6,"Green",3442,54015.87,15.69
+"Nottinggate North",72.1,"Light Green",4660,73204.59,15.71
+"Queenswood Heights-Kinsella Park",74.2,"Green",3397,55226.68,16.26
+"Billings Bridge",65.1,"Yellow",6553,106733.28,16.29
+"Westboro-Hampton Park",74.7,"Green",3630,61098.75,16.83
+"Chapel Hill North-Beausejour",72.0,"Light Green",4415,75351.95,17.07
+"Cummings-Cyrville",49.9,"Red",4146,70920.10,17.11
+"Glen Cairn-Abbottsville Crossing",69.9,"Light Green",6925,119907.69,17.32
+"Glebe-Lansdowne",77.2,"Green",4451,77753.55,17.47
+"Blackburn Hamlet",72.4,"Light Green",4803,85264.57,17.75
+"Nottinggate South-Provence",70.0,"Light Green",3876,71629.29,18.48
+"Findley Creek South",67.7,"Yellow",3752,69688.74,18.57
+"Hunt Club-Bank-Conroy",67.5,"Yellow",3638,68847.82,18.92
+"Parkwood Hills",63.9,"Red",4858,92223.24,18.98
+"Barrhaven Southwest",71.4,"Light Green",8910,173465.25,19.47
+"Sttitsville-Huntmar",71.6,"Light Green",5374,104768.71,19.50
+"Barrhaven-Rideaucrest",74.2,"Green",6721,136985.90,20.38
+"Barrhaven Southeast",71.4,"Light Green",5321,108510.71,20.39
+"Hunt Club Woods",71.0,"Light Green",2666,55086.60,20.66
+"Riverside Park South",74.9,"Green",3030,63937.19,21.10
+"Bells Corners East-Lynwood Village-Arbeatha Park",67.8,"Yellow",4564,98140.77,21.50
+"Rideau Gardens",81.4,"Green",4613,99610.18,21.59
+"Fallingbrook-Ridgenount",74.5,"Green",3048,66294.89,21.75
+"Riverview-Blair",66.5,"Yellow",4296,94067.39,21.90
+"Bruce Farm-Leslie Park",69.8,"Light Green",3056,67257.59,22.01
+"Fallingbrook-Gardenway West",76.5,"Green",2509,55958.73,22.30
+"Orleans Village-Chateauneuf North",74.5,"Green",5266,117482.40,22.31
+"Carson Grove",69.5,"Yellow",5132,114532.14,22.32
+"Clementine",59.5,"Red",4147,93715.45,22.60
+"Chapel Hill South-Spring Valley",73.4,"Green",5385,122227.55,22.70
+"Hunt Club West-Ashgrove-Shearwater Court",52.0,"Red",5194,118005.22,22.72
+"Hawthorne-Carlsbad Springs",67.5,"Yellow",10128,232266.27,22.93
+"Foster Farm",63.5,"Red",6826,160115.01,23.46
+"Stittsville-Iber Rd-Stanley Corners",71.8,"Light Green",14304,336058.87,23.49
+"Greenboro East",64.3,"Red",6083,143267.75,23.55
+"Orleans Village-Chateauneuf South",72.3,"Light Green",4687,112368.43,23.97
+"Rothwell Village-Beaconwood",64.5,"Yellow",5357,131632.19,24.57
+"Carlington-Belleview-Lepage-Caldwell",48.4,"Red",6015,148761.30,24.73
+"South March-Brookside-Briarbrook",70.1,"Light Green",5919,146351.32,24.73
+"Jeanne d'Arc Park-Terry Fox Park",72.5,"Light Green",3112,79234.86,25.46
+"Greenboro-Hunt Club Park",62.2,"Red",4075,107266.33,26.32
+"Old Barrhaven East-Fallowfield Rd",72.8,"Light Green",2609,69086.33,26.48
+"Goulbourn",68.6,"Yellow",5324,141140.56,26.51
+"Barrhaven-Rideaucrest South",72.4,"Light Green",6369,176288.57,27.68
+"Pineview-Cyrville",65.7,"Yellow",6652,190771.87,28.68
+"Avalon West",68.3,"Yellow",7444,216147.83,29.04
+"Barrhaven-Baroness",74.2,"Green",1521,44501.25,29.26
+"Avalon East",68.3,"Yellow",9104,268046.24,29.44
+"Pinecrest Terrace",67.5,"Yellow",5542,170304.56,30.73
+"Sandy Hill-Strathcona Heights",37.4,"Red",1891,58372.43,30.87
+"South March Morgan's Grant North",73.1,"Green",3773,118001.69,31.28
+"Katimavik-Hazeldean-McCurdy",72.6,"Light Green",3115,100154.23,32.15
+"Fallingbrook-Charlemagne",70.9,"Light Green",4671,151400.90,32.41
+"Rockcliffe Park",75.9,"Green",1888,64107.12,33.96
+"Constance Bay-Dunrobin",63.7,"Red",7000,238306.08,34.04
+"Alta Vista",81.4,"Green",4014,140246.22,34.94
+"Barrhaven-Chapman Mills North",65.2,"Yellow",3146,113849.26,36.19
+"Rothwell Heights",73.6,"Green",1643,60173.93,36.62
+"Findley Creek North",67.7,"Yellow",7703,286302.83,37.17
+"Craig Henry-Woodvale",66.0,"Yellow",6931,259139.32,37.39
+"Stittsville-Amberwood Village",74.7,"Green",3481,135322.42,38.87
+"Bridlewood-Steeple Chase Dr",73.4,"Green",4951,197812.78,39.95
+"Centrepointe",74.6,"Green",6966,278398.58,39.97
+"Hunt Club -Blossom Park-Timbermill",67.5,"Yellow",5269,212560.90,40.34
+"Queenswood Heights North",72.4,"Light Green",3887,157501.59,40.52
+"Greenboro",65.8,"Yellow",5882,240571.41,40.90
+"Queenswood Village",71.5,"Light Green",3982,163563.20,41.08
+"Hunt Club Park-East Industrial",62.2,"Red",4481,185541.53,41.41
+"Wateridge Village at Rockcliffe",52.5,"Red",2737,115169.67,42.08
+"Old Barrhaven West-Mowat Farm Park-Malvern Park",69.8,"Light Green",4341,184398.71,42.48
+"Beacon Hill South",60.6,"Red",3189,138858.49,43.54
+"Old Barrhaven East-Longfields",69.8,"Light Green",4242,185287.81,43.68
+"Metcalfe-Edwards-Vernon",68.0,"Yellow",6589,291148.99,44.19
+"Qualicum-Graham Park",84.1,"Green",1784,79368.64,44.49
+"Village Green-Centrum",67.8,"Yellow",6109,277530.85,45.43
+"Glen Cairn-Blackstone",70.6,"Light Green",3009,139485.11,46.36
+"Barrhaven-Heart's Desire",69.4,"Yellow",3595,167440.96,46.58
+"Carp",70.7,"Light Green",7824,371333.55,47.46
+"Crystal Bay-Lakeview Park",73.9,"Green",3941,188710.22,47.88
+"Nottinggate South-Aquaview",70.0,"Light Green",3709,178264.31,48.06
+"Marlborough",64.1,"Red",2368,113861.08,48.08
+"Ledbury-Albion",47.7,"Red",3111,152891.54,49.15
+"Old Ottawa South-Brewer Park",80.9,"Green",4126,205671.28,49.85
+"Convent Glen-Place d'Orleans",68.6,"Yellow",3387,170713.24,50.40
+"Kanata Lakes",73.9,"Green",6552,334661.89,51.08
+"Osgoode",69.7,"Light Green",4910,251048.06,51.13
+"Kinburn-Galetta-Fitzroy",68.0,"Yellow",4616,238532.60,51.68
+"Summerside",70.0,"Light Green",1167,60373.41,51.73
+"Stittsville South",73.2,"Green",5772,301351.75,52.21
+"Stittsville-Jackson Trails-Timbermere Park",71.6,"Light Green",5863,309319.31,52.76
+"Arlington Woods-Sheahan Estates",71.4,"Light Green",4695,254574.21,54.22
+"Greely",70.1,"Light Green",7622,416723.88,54.67
+"Chapel Hill South-Page",73.4,"Green",8441,475407.21,56.32
+"Barrhaven-Jockvale",65.2,"Yellow",4124,237455.92,57.58
+"Richmond Village",69.1,"Yellow",5733,341190.67,59.51
+"Stittsville-Crossing Bridge",74.1,"Green",6095,372976.01,61.19
+"Hiawatha Park-Voyageurs Park",74.6,"Green",4779,293948.55,61.51
+"North Gover-Kars",71.3,"Light Green",7026,443925.74,63.18
+"Katimavik-Hazeldean-Kakulu",69.8,"Light Green",6200,400787.45,64.64
+"South March Morgan's Grant South",73.1,"Green",5817,386549.23,66.45
+"Beaverbrook",68.0,"Yellow",5094,349011.30,68.51
+"Merivale Gardens-Pineglen",74.8,"Green",4172,296456.07,71.06
+"Manotick Station",71.5,"Light Green",5078,375782.31,74.00
+"Barrhaven West",71.4,"Light Green",4781,355850.99,74.43
+"Kanata Estates",72.1,"Light Green",5137,391407.16,76.19
+"Chapel Hill North-Willowbark",78.6,"Green",3709,284535.47,76.71
+"Riverside Park",66.6,"Yellow",4692,360766.00,76.89
+"Barrhaven-River Run-Cambrian",71.4,"Light Green",6309,487346.98,77.25
+"Riverside South-Spratt Rd-Earl Armstrong Rd",73.5,"Green",6255,531496.18,84.97
+"Tanglewood",66.9,"Yellow",4492,396030.29,88.16
+"Carleton Heights",73.4,"Green",2901,260838.63,89.91
+"Chatelaine Village",69.5,"Yellow",4537,438535.48,96.66
+"Cumberland-Sarsfield",67.0,"Yellow",7429,720689.41,97.01
+"Navan-Vars",69.6,"Light Green",5596,545352.92,97.45
+"Riverside Gate",72.4,"Light Green",1346,134544.32,99.96
+"Manotick-Long Island",71.2,"Light Green",5315,561430.88,105.63
+"Beacon Hill North",70.3,"Light Green",3985,468401.05,117.54
+"Riverside South",75.9,"Green",6327,800998.88,126.60
+"Kanata-Goldridge",72.1,"Light Green",5853,744935.46,127.27
+"Barrhaven-Stonebridge",78.4,"Green",4050,521246.15,128.70
+"Cardinal Creek-Springridge",73.2,"Green",5806,777998.71,134.00
+"Leitrim",67.7,"Yellow",2634,402319.23,152.74
+"Manordale",63.8,"Red",1827,364664.95,199.60
+"Greenbelt-Mer Bleue",64.5,"Yellow",997,226172.13,226.85
+"South March",70.3,"Light Green",3762,1033433.26,274.70
+"Greenbelt-Fallowfield",62.6,"Red",2194,803339.94,366.15
+"Greenbelt-Greenbank",0.0,"No data",10,38763.17,3876.32
+"Centretown-Elgin-Cooper",66.9,"Yellow",4881,NULL,NULL
+"LeBreton Flats",81.6,"Green",847,NULL,NULL
+"University of Ottawa",58.7,"Red",770,NULL,NULL
+"Rideau River Park-Riviera",60.2,"Red",4426,NULL,NULL
